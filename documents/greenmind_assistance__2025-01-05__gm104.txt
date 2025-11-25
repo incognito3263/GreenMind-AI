@@ -1,0 +1,24 @@
+{"id":"gm104","source":"GreenMind AI Assistance & Recommendations","url":"","lang":"uz","author":"GreenMind Advisory Module","date":"2025-01-05","tags":["assistance","recommendations","energy-saving","enterprise-support"]}
+
+GreenMind AI korxona yordam so‘raganda avtomatik ravishda:
+
+1) Elektr bo‘yicha maslahatlar  
+- LEDga o‘tish  
+- Yuklamani smena bo‘yicha qayta taqsimlash  
+- Idle uskunalarni o‘chiruvchi relay tizimini yoqish
+
+2) Gaz bo‘yicha maslahatlar  
+- Qozon samaradorligini tahlil qilish  
+- Issiqlik izolyatsiyasini kuchaytirish  
+- Gaz oqimini tekshirish
+
+3) Suv bo‘yicha maslahatlar  
+- Recirculation tizimiga o‘tish  
+- Nosoz quvurlarni almashtirish  
+- Suv sarfini threshold bilan cheklash
+
+4) Favqulodda holatlar  
+AI gaz oqish, suv sizib chiqish, elektr sakrash bo‘lsa darhol xabar beradi va avariya rejimini yoqadi.
+
+5) Agar maslahatga amal qilinmasa  
+AI 72 soat ichida chora ko‘rilmasa davlat organlariga elektron hisobot yuboradi.

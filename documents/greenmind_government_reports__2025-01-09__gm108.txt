@@ -1,0 +1,18 @@
+{"id":"gm108","source":"GreenMind Automated Government Reports","url":"","lang":"uz","author":"GreenMind Compliance Unit","date":"2025-01-09","tags":["compliance","reports","government"]}
+
+GreenMind AI davlat organlariga yuboradigan avtomatik hisobotlar:
+
+1) Energetika inspeksiyasi  
+- Normadan oshgan elektr sarfi  
+- Yuklama cho‘qqilari  
+- Transformator ortiqcha qizishi
+
+2) Gaz ta’minoti xizmati  
+- Gaz oqish ehtimoli  
+- Gaz sarfining keskin ko‘tarilishi  
+- Qozon samaradorligi 75% dan past bo‘lsa
+
+3) Ekologiya agentligi  
+- Suv sarfining keskin oshishi  
+- Issiqlik energiyasi yo‘qotishlari  
+- Korxonaning FootPrint ko‘rsatkichlari

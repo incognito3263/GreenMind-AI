@@ -1,0 +1,21 @@
+{"id":"gm110","source":"GreenMind AI Alert Protocols","url":"","lang":"uz","author":"GreenMind Safety Unit","date":"2025-01-11","tags":["alerts","safety","protocols"]}
+
+GreenMind AI ogohlantirish protokollari:
+
+1) Sariq Signal  
+- Normadan ozgina oshish  
+- Sensor kechikishi (5 daqiqa)  
+- Elektr sarfi 10% ko‘tarilishi
+
+2) Qizil Signal  
+- Elektr/gaz/suv sarfi 25%+ oshsa  
+- Gaz oqish ehtimoli  
+- Suv sizib chiqish signali  
+- Qozon xavfli temperatura
+
+3) Qora Signal (Emergency)  
+- Kuchli gaz oqish  
+- Transformator qizishi  
+- Suv bosimi to‘satdan pasayishi  
+
+Har bir signal darajasida AI avtomatik ravishda mas’ul shaxslarga xabar yuboradi.

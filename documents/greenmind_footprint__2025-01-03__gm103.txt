@@ -1,0 +1,18 @@
+{"id":"gm103","source":"GreenMind AI Footprint Analysis","url":"","lang":"uz","author":"GreenMind Science Department","date":"2025-01-03","tags":["footprint","carbon","water","energy","sustainability"]}
+
+GreenMind AI korxonalar uchun Footprint (energiya izi) hisoblaydi:
+
+1) Energy Footprint  
+Elektr sarfi asosida: kWh iste'mol, maksimal yuklama cho‘qqilari, yo‘qotishlar.
+
+2) Gas Footprint  
+Gaz sarfi, yoqilg‘i samaradorligi, issiqlik yo‘qotishlari, oqish ehtimoli.
+
+3) Water Footprint  
+Suv iste'moli, sizib chiqishlar, sovutish tizimlaridagi ortiqcha sarf.
+
+AI FootPrintni kamaytirish uchun:
+- LEDga o‘tish  
+- Nasoslarni optimallashtirish  
+- Sovutish tizimlarida qayta ishlatish (reuse)  
+- Avtomatik o‘chirish tizimlari

@@ -1,0 +1,18 @@
+{"id":"gm107","source":"GreenMind AI Anomaly Detection","url":"","lang":"uz","author":"GreenMind ML Department","date":"2025-01-08","tags":["anomaly","detection","ml","monitoring"]}
+
+GreenMind AI anomaliyalarni aniqlash algoritmlari:
+
+1) Threshold-Based Detection  
+Har bir uskuna uchun normativ iste'mol diapazoni mavjud. Diapazondan chiqsa AI alert beradi.
+
+2) Time Series Forecasting  
+AI SARIMA, LSTM yoki Prophet modellari orqali ertangi sarfni prognoz qiladi. Prognozdan 25% ortiq farq anomaliya sanaladi.
+
+3) Consumption Spike Detection  
+Elektr sarfi 10 daqiqada 40% ko‘tarilsa — “Energy Spike Alert”.
+
+4) Leakage Detection Algorithm  
+Suv yoki gaz oqimi kechasi 00:00–05:00 oralig‘ida tushmasdan davom etsa — “Possible Leakage”.
+
+5) Sensor Health Check  
+Sensor 10 daqiqadan ko‘p ma’lumot bermasa — “Device Offline Alert”.

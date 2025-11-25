@@ -1,0 +1,23 @@
+{"id":"gm106","source":"GreenMind Energy Saving Strategies","url":"","lang":"uz","author":"GreenMind Advisory Unit","date":"2025-01-07","tags":["energy","saving","optimization"]}
+
+GreenMind AI tavsiya qiladigan energiya tejamkor strategiyalar:
+
+1) Energiya yuklamasini tekislash  
+- Yuklama cho‘qqilarini kamaytirish  
+- Ishlab chiqarishni past tarif vaqtlariga moslashtirish
+
+2) Qurilmalarni optimallashtirish  
+- Eski motorlarni IE3/IE4 samarador sinfiga almashtirish  
+- Kompressor va ventilyatorlar uchun VFD qo‘llash
+
+3) Avtomatlashtirish  
+- “Smart relay” orqali avtomatik o‘chirish  
+- Sensor bilan boshqariladigan yoritish tizimi
+
+4) Issiqlik tizimlari  
+- Qozon samaradorligini 85%+ ga chiqarish  
+- Issiqlik izolyatsiyasini yangilash
+
+5) Sovutish tizimlari  
+- Chiller va kondensatorlarni tozalash  
+- Suvni qayta aylantiruvchi tizimga o‘tish

@@ -1,0 +1,24 @@
+{"id":"gm105","source":"GreenMind IoT Sensor Specifications","url":"","lang":"uz","author":"GreenMind Hardware Unit","date":"2025-01-06","tags":["iot","sensors","hardware","monitoring"]}
+
+GreenMind IoT datchiklari turlari:
+
+1) Elektr datchigi (Smart Meter)  
+- O‘lchov: kWh, A, V, PF  
+- Real-time ma'lumot: har 10 soniyada  
+- Qo‘llaniladi: ishlab chiqarish liniyalari, transformatorlar, sexlar
+
+2) Gaz datchigi  
+- O‘lchov: m³  
+- Oqish aniqlash: 3 bosqich  
+- Xavfsizlik rejimi: avtomatik shut-off qo‘llab-quvvatlashi
+
+3) Suv datchigi  
+- O‘lchov: m³  
+- Sizib chiqishni aniqlash uchun oqim dinamikasi algoritmi mavjud
+
+4) Issiqlik datchigi  
+- O‘lchov: Gcal  
+- Qozonxona samaradorligini kuzatadi
+
+5) Ulanish protokollari  
+Modbus RTU, LoRaWAN, WiFi, Ethernet

@@ -1,0 +1,25 @@
+{"id":"gm109","source":"GreenMind Footprint Audit Process","url":"","lang":"uz","author":"GreenMind Audit Team","date":"2025-01-10","tags":["audit","footprint","inspection"]}
+
+GreenMind AI Audit Jarayoni:
+
+1) Ma’lumot yig‘ish  
+So‘nggi 30 kunlik elektr, gaz va suv sarfi to‘planadi.
+
+2) Normalizatsiya  
+Ma’lumot ishlab chiqarish hajmi bilan solishtiriladi (kWh per unit, m³ per unit).
+
+3) Qaror daraxti  
+AI quyidagilarni tekshiradi:
+- haddan tashqari sarf kunlari  
+- uskuna yuklamasidagi sakrashlar  
+- sensorga asoslangan leak signallari  
+- yo‘qotishlar (losses)
+
+4) Audit natijasi  
+Korxona 3 kategoriya:  
+- Yashil (norma ichida)  
+- Sariq (monitoring kuchaytiriladi)  
+- Qizil (davlat organlariga xabar)
+
+5) Yakuniy tavsiyalar  
+Har bir bo‘lim bo‘yicha optimallashtirish rejasi beriladi.

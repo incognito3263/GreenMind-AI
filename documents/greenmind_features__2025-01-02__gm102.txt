@@ -1,0 +1,21 @@
+{"id":"gm102","source":"GreenMind AI Key Features","url":"","lang":"uz","author":"GreenMind Systems","date":"2025-01-02","tags":["features","iot","alerts","energy-saving"]}
+
+GreenMind AI asosiy funksiyalari:
+
+1) Real Time Monitoring  
+IoT datchiklar soniyama-soniya elektr, gaz va suv sarfini o‘lchaydi. Dashboard orqali joriy iste'mol, trendlar va limitlar ko‘rinadi.
+
+2) Anomaliya Aniqlash  
+AI normal iste'molni kuzatadi va keskin ko‘tarilish yoki tushishni aniqlasa avtomatik alert beradi.
+
+3) Smart Alerts  
+- Elektr sarfi normadan oshsa  
+- Gaz oqimi orqaga qaytmasa  
+- Suv sizib chiqish aniqlansa  
+AI mas’ullarni ogohlantiradi.
+
+4) Energiya Tejash Tavsiyalari  
+AI ish smenasi, uskuna yuklamasi, va iste'mol cho‘qqilarini analiz qilib optimallashtirilgan strategiyalar beradi.
+
+5) Davlat Organlariga Avto-Xabar  
+Korxona takroriy ravishda limit buzsa, GreenMind AI energetika, gaz ta’minoti yoki ekologiya bo‘limiga hisobot yuboradi.

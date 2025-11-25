@@ -1,0 +1,10 @@
+{"id":"gm101","source":"GreenMind AI Core Description","url":"","lang":"uz","author":"GreenMind Systems","date":"2025-01-01","tags":["greenmind","footprint","energy","iot","monitoring"]}
+
+GreenMind AI — bu korxonalar uchun elektr energiyasi, tabiiy gaz, suv va boshqa kommunal resurslardan foydalanishni real vaqt rejimida kuzatadigan, tahlil qiladigan va optimallashtiradigan aqlli platformadir. Tizim IoT datchiklar orqali to‘plangan ma’lumotlarni markaziy serverga yuboradi va sarf bo‘yicha aniq hisob-kitoblar chiqaradi.
+
+GreenMind AI kuzatadigan resurslar:
+- Elektr energiyasi (kWh)
+- Gaz sarfi (m³)
+- Suv sarfi (m³)
+- Issiqlik energiyasi (Gcal)
+- Uskuna yuklamasi va quvvati
